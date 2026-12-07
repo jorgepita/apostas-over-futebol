@@ -1,10 +1,10 @@
 {
   "providerHealth": {
     "api-football": {
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 12,
       "status": "warning",
       "lastSuccessAt": "2026-12-01T11:00:54.457584+00:00",
-      "lastCheckedAt": "2026-12-07T03:40:11.712908+00:00",
+      "lastCheckedAt": "2026-12-07T20:35:35.424181+00:00",
       "lastError": {
         "provider": "api-football",
         "endpoint": "https://v3.football.api-sports.io/fixtures?league=203&season=2026&date=2026-12-05",
@@ -16,7 +16,7 @@
         "category": "PLAN_LIMIT",
         "message": "plan: Free plans do not have access to this season, try from 2022 to 2024.",
         "retryable": false,
-        "timestamp": "2026-12-07T03:40:06.181665+00:00"
+        "timestamp": "2026-12-07T20:35:30.175783+00:00"
       }
     }
   }
